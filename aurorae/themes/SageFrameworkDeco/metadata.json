@@ -1,0 +1,24 @@
+{
+    "KPackageStructure": "aurorae",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "ISlimeGuy"
+            }
+        ],
+        "Category": "Plasma 6 Window Decorations",
+        "ServiceTypes": [
+            "aurorae"
+        ],
+        "EnabledByDefault": true,
+        "Name": "SageFrameworkDeco",
+        "Description": "SageFrameworkDeco minimal and colored window decorations",
+        "Id": "SageFrameworkDeco",
+        "License": "GPL v3",
+        "Version": "1.0",
+        "X-KDE-PluginInfo-blur": true,
+        "X-KPackage-Dependencies": [],
+        "Website": "https://github.com/isg64/fwsage"
+    }
+}

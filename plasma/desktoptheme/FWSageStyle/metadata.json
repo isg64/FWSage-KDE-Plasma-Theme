@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "ISlimeGuy"
+            }
+        ],
+        "Category": "",
+        "Description": "Sage Framework Theme, modified from Jux for Plasma",
+        "EnabledByDefault": true,
+        "Id": "FWSageStyle",
+        "License": "LGPL",
+        "Name": "FWSageStyle",
+        "Version": "1.0",
+        "Website": "https://github.com/isg64/fwsage"
+    },
+    "X-Plasma-API": "5.0"
+}

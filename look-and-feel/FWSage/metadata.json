@@ -1,0 +1,25 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "ISlimeGuy"
+            }
+        ],
+        "Category": "Global Themes (Plasma 6)",
+        "Description": "Dark sage-green KDE Plasma 6 global theme inspired by the Framework Laptop.",
+        "EnabledByDefault": true,
+        "Id": "FWSage",
+        "License": "GPL-3.0",
+        "Name": "FWSage",
+        "ServiceTypes": [
+            "Plasma/LookAndFeel"
+        ],
+        "Version": "1.0",
+        "Website": "https://github.com/isg64/fwsage"
+    },
+    "Keywords": "Desktop;Workspace;Appearance;Look and Feel;Dark;Sage;Framework;",
+    "X-Plasma-APIVersion": "2",
+    "X-Plasma-MainScript": "default"
+}
